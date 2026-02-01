@@ -1,0 +1,8 @@
+{
+  "name": "BUZZ - Social Servers & More",
+  "description": "A vibrant social platform to join 20-person chat servers, share media, earn badges, and find friends or recommendations based on your interests and location.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
